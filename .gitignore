@@ -1,0 +1,17 @@
+# inputs and everything that the scripts write
+sudoku/data/*
+sudoku/ckpt/*
+sudoku/res/*
+sudoku/samples/*
+sudoku/log/*
+sudoku_ext/res/*
+sudoku_ext/samples/*
+sudoku_ext/log/*
+paper/data.json
+paper/fig_data.npz
+paper/tables/*
+paper/figures/*
+!**/.gitkeep
+__pycache__/
+*.py[cod]
+.venv/
